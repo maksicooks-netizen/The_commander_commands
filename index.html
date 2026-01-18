@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Commands - Best Commands by Version</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>⚒️ Minecraft Commands</h1>
+                <p class="subtitle">Curated best commands grouped by version</p>
+            </div>
+            <button class="btn-generate" id="generateBookBtn">Generate /give Book Command</button>
+        </header>
+
+        <div class="main-wrapper">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <h2>Versions</h2>
+                <div class="version-list" id="versionList">
+                    <!-- Populated by JavaScript -->
+                </div>
+                <hr class="divider">
+                <button class="btn-copy-all" id="copyAllBtn">📋 Copy All (Plain Text)</button>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="content">
+                <div class="search-container">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="search-box" 
+                        placeholder="Search commands, examples, descriptions..."
+                        aria-label="Search commands"
+                    >
+                </div>
+
+                <div class="commands-grid" id="commandsGrid">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Modal for /give book command -->
+    <div class="modal" id="bookModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Generated /give Book Command</h2>
+                <button class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p class="compat-note">
+                    <strong>Note:</strong> This command uses <code>minecraft:written_book</code> syntax (Minecraft 1.13+). 
+                    For older versions, the syntax differs. <a href="#" onclick="alert('For pre-1.13 servers, use /give @s written_book 1 0 {pages:[...]}')" style="color: inherit;">Learn more about legacy syntax</a>.
+                </p>
+                <textarea 
+                    id="bookCommandOutput" 
+                    class="command-output" 
+                    readonly 
+                    aria-label="Generated book command"
+                ></textarea>
+                <div class="modal-actions">
+                    <button class="btn-copy" id="copyBookCommandBtn">📋 Copy Command</button>
+                    <button class="btn-secondary" id="closeModalBtn2">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
