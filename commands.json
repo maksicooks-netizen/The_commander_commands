@@ -1,0 +1,354 @@
+{
+  "1.8": [
+    {
+      "command": "give",
+      "example": "/give @s minecraft:diamond_sword 1 0 {Enchantments:[{id:sharpness,lvl:5}]}",
+      "description": "Give a player an item with custom NBT data (enchantments, custom name, etc.)",
+      "notes": "Works with all items; NBT tags vary by item type"
+    },
+    {
+      "command": "summon",
+      "example": "/summon Armor Stand ~ ~1 ~ {ShowArms:1b,Rotation:[90f,0f]}",
+      "description": "Spawn an entity at a specific location with custom properties",
+      "notes": "Available for all entity types with different NBT parameters"
+    },
+    {
+      "command": "setblock",
+      "example": "/setblock ~ ~ ~ redstone_lamp 0 {RedstoneSignal:15}",
+      "description": "Place or replace a block at a specific coordinate",
+      "notes": "Block states and data values change between versions"
+    },
+    {
+      "command": "fill",
+      "example": "/fill ~-5 ~ ~-5 ~5 ~5 ~5 stone",
+      "description": "Fill a large area with a specific block",
+      "notes": "Useful for terraforming and building quickly"
+    },
+    {
+      "command": "clone",
+      "example": "/clone ~-10 ~ ~-10 ~-1 ~10 ~-1 ~ ~20 ~",
+      "description": "Clone/copy a region of blocks from one location to another",
+      "notes": "Very powerful for duplicating structures"
+    }
+  ],
+  "1.12": [
+    {
+      "command": "give",
+      "example": "/give @s diamond_sword 1 0 {Enchantments:[{id:sharpness,lvl:5}]}",
+      "description": "Give a player an item (minecraft: prefix optional in 1.12)",
+      "notes": "NBT syntax similar to 1.8"
+    },
+    {
+      "command": "advancement",
+      "example": "/advancement grant @s only minecraft:story/mine_stone",
+      "description": "Grant or revoke advancements to players",
+      "notes": "Requires advancement JSON files to be set up"
+    },
+    {
+      "command": "recipe",
+      "example": "/recipe give @s minecraft:furnace",
+      "description": "Unlock or lock recipes for players",
+      "notes": "Can unlock single recipes or all recipes"
+    },
+    {
+      "command": "bossbar",
+      "example": "/bossbar create minecraft:boss {\"text\":\"Boss Name\"}",
+      "description": "Create and manage custom boss bar displays",
+      "notes": "Added in 1.9; useful for custom UI elements"
+    },
+    {
+      "command": "team",
+      "example": "/team create red {\"text\":\"Red Team\",\"color\":\"red\"}",
+      "description": "Create and manage player teams with custom colors and rules",
+      "notes": "Teams can enable/disable PvP, show names, etc."
+    }
+  ],
+  "1.13": [
+    {
+      "command": "give",
+      "example": "/give @s diamond_sword{Enchantments:[{id:minecraft:sharpness,lvl:5}]}",
+      "description": "Give a player an item (namespace prefix required)",
+      "notes": "Syntax changed in 1.13; minecraft: prefix now required"
+    },
+    {
+      "command": "execute",
+      "example": "/execute as @e[type=player] at @s run particle flame ~ ~1 ~ 0.2 0.2 0.2 0.1 5",
+      "description": "Execute a command from/at the position of other entities",
+      "notes": "Completely revamped syntax in 1.13; much more powerful"
+    },
+    {
+      "command": "locate",
+      "example": "/locate structure fortress",
+      "description": "Find the nearest structure of a specific type",
+      "notes": "Returns coordinates; works for all named structures"
+    },
+    {
+      "command": "loot",
+      "example": "/loot give @s loot minecraft:entities/zombie",
+      "description": "Generate loot table results and give items",
+      "notes": "Powerful for custom rewards and farming"
+    },
+    {
+      "command": "data",
+      "example": "/data get block ~ ~ ~ Items[0].tag.Enchantments",
+      "description": "View, modify, or copy NBT data from blocks and entities",
+      "notes": "Central command for all NBT manipulation"
+    }
+  ],
+  "1.14": [
+    {
+      "command": "execute",
+      "example": "/execute if score @s kills >= 10 run advancement grant @s story/obtain_book",
+      "description": "Chain conditional commands based on scores, position, or block state",
+      "notes": "Additional subcommands like 'if' and 'unless' for complex logic"
+    },
+    {
+      "command": "summon",
+      "example": "/summon zombie ~ ~1 ~ {Health:100,Passengers:[{id:zombie}]}",
+      "description": "Spawn mobs with custom properties and passengers",
+      "notes": "Passengers can stack mobs; useful for bosses"
+    },
+    {
+      "command": "forceload",
+      "example": "/forceload add 100 100 110 110",
+      "description": "Force chunks to load permanently for contraptions",
+      "notes": "New in 1.13; essential for redstone contraptions"
+    },
+    {
+      "command": "schedule",
+      "example": "/schedule function namespace:function_name 20t",
+      "description": "Schedule a function to run after a delay",
+      "notes": "Used for timed events and loops"
+    },
+    {
+      "command": "reload",
+      "example": "/reload",
+      "description": "Reload datapacks without restarting the server",
+      "notes": "Helpful for development and testing"
+    }
+  ],
+  "1.15": [
+    {
+      "command": "worldborder",
+      "example": "/worldborder center 0 0 && /worldborder set 5000",
+      "description": "Set the world border center and size",
+      "notes": "Affects player movement and exploration"
+    },
+    {
+      "command": "teleport",
+      "example": "/teleport @s 100 64 100 facing entity @e[type=player,limit=1]",
+      "description": "Teleport players with rotation control",
+      "notes": "Can face entities or specific coordinates"
+    },
+    {
+      "command": "difficulty",
+      "example": "/difficulty hard",
+      "description": "Set world difficulty (peaceful, easy, normal, hard)",
+      "notes": "Affects mob spawn rates and damage"
+    },
+    {
+      "command": "seed",
+      "example": "/seed",
+      "description": "Display the world seed (if cheats enabled)",
+      "notes": "Useful for multiplayer sharing"
+    },
+    {
+      "command": "spawnpoint",
+      "example": "/spawnpoint @s 100 64 100",
+      "description": "Set or change a player's spawn point",
+      "notes": "Players respawn at set location"
+    }
+  ],
+  "1.16": [
+    {
+      "command": "structure",
+      "example": "/structure load minecraft:stronghold 100 100 100",
+      "description": "Load saved structures with rotation and mirroring",
+      "notes": "Useful for custom generation and building"
+    },
+    {
+      "command": "fill",
+      "example": "/fill ~-5 ~-5 ~-5 ~5 ~5 ~5 blackstone replace dirt",
+      "description": "Fill area with block and optional replace filter",
+      "notes": "1.16 added Nether-specific blocks"
+    },
+    {
+      "command": "attribute",
+      "example": "/attribute @s minecraft:generic.max_health base set 40",
+      "description": "Modify entity attributes (health, speed, armor, etc.)",
+      "notes": "Powerful for custom mobs and player buffs"
+    },
+    {
+      "command": "enchant",
+      "example": "/enchant @s mending",
+      "description": "Enchant held item with specified enchantment",
+      "notes": "Quick alternative to /give with NBT"
+    },
+    {
+      "command": "xp",
+      "example": "/xp add @s 100 levels",
+      "description": "Grant experience points or levels",
+      "notes": "Can add/remove XP directly"
+    }
+  ],
+  "1.17": [
+    {
+      "command": "execute",
+      "example": "/execute as @s at @s run summon marker ~ ~ ~ {Tags:[\"marker\"]}",
+      "description": "Place markers for advanced position tracking",
+      "notes": "1.17 introduced marker entities (invisible)"
+    },
+    {
+      "command": "scoreboard",
+      "example": "/scoreboard players set @s money 100",
+      "description": "Create and manage scoreboards for tracking values",
+      "notes": "Essential for custom game mechanics"
+    },
+    {
+      "command": "function",
+      "example": "/function namespace:my_function",
+      "description": "Execute a function from a datapack",
+      "notes": "Allows reusable command sequences"
+    },
+    {
+      "command": "clear",
+      "example": "/clear @s diamond 0 1",
+      "description": "Remove items from player inventory",
+      "notes": "Can target specific items and amounts"
+    },
+    {
+      "command": "playsound",
+      "example": "/playsound entity.generic.explode block @a ~ ~ ~ 1 1 0.5",
+      "description": "Play a sound effect to nearby players",
+      "notes": "Useful for audio feedback in games"
+    }
+  ],
+  "1.18": [
+    {
+      "command": "data",
+      "example": "/data modify entity @s CustomName set value '{\"text\":\"Custom Name\",\"color\":\"red\"}'",
+      "description": "Modify NBT data with JSON text components",
+      "notes": "Powerful for custom names with colors/formatting"
+    },
+    {
+      "command": "effect",
+      "example": "/effect give @s speed 300 2",
+      "description": "Apply status effects to players/mobs",
+      "notes": "Duration in ticks; level determines potency"
+    },
+    {
+      "command": "damage",
+      "example": "/damage @s 5 minecraft:player_attack from @e[type=zombie,limit=1]",
+      "description": "Deal damage to entities with source tracking",
+      "notes": "New in 1.19; useful for custom damage"
+    },
+    {
+      "command": "item",
+      "example": "/item replace entity @s weapon.mainhand with diamond_sword{Enchantments:[{id:sharpness,lvl:5}]}",
+      "description": "Directly modify or replace held items",
+      "notes": "More precise than give; useful in contraptions"
+    },
+    {
+      "command": "say",
+      "example": "/say Hello, players!",
+      "description": "Broadcast a message as the server",
+      "notes": "Shows with [Server] prefix"
+    }
+  ],
+  "1.19": [
+    {
+      "command": "message",
+      "example": "/msg @s \"This is a private message\"",
+      "description": "Send private messages to players",
+      "notes": "Alternative to tell; new syntax in 1.19"
+    },
+    {
+      "command": "teleport",
+      "example": "/teleport @s @e[type=player,limit=1] facing entity @e[type=end_crystal,limit=1] eyes",
+      "description": "Advanced teleport with facing options",
+      "notes": "Can face entity eyes or feet"
+    },
+    {
+      "command": "particle",
+      "example": "/particle minecraft:flame ~ ~1 ~ 0.5 0.5 0.5 0.1 10",
+      "description": "Display particle effects at coordinates",
+      "notes": "Great for visual effects and polish"
+    },
+    {
+      "command": "publish",
+      "example": "/publish",
+      "description": "Open singleplayer world to LAN",
+      "notes": "Enables multiplayer on singleplayer"
+    },
+    {
+      "command": "stopsound",
+      "example": "/stopsound @a * minecraft:block.note_block.harp",
+      "description": "Stop playing sounds to players",
+      "notes": "Can target all sounds or specific ones"
+    }
+  ],
+  "1.20": [
+    {
+      "command": "execute",
+      "example": "/execute store result score @s health run data get entity @s Health",
+      "description": "Store command results in scoreboard",
+      "notes": "Advanced for complex command chains"
+    },
+    {
+      "command": "fill",
+      "example": "/fill ~-10 ~-10 ~-10 ~10 ~10 ~10 air",
+      "description": "Clear large areas with air",
+      "notes": "One of the most useful commands"
+    },
+    {
+      "command": "clone",
+      "example": "/clone ~ ~ ~ ~20 ~20 ~20 ~30 ~ ~ filtered",
+      "description": "Clone with filtering for specific blocks",
+      "notes": "Useful for selective copying"
+    },
+    {
+      "command": "testfor",
+      "example": "/testfor @e[type=creeper,r=20]",
+      "description": "Test if entities match criteria (legacy; use execute if in 1.13+)",
+      "notes": "Mostly superseded by execute command"
+    },
+    {
+      "command": "spreadplayers",
+      "example": "/spreadplayers 100 100 20 50 true @a",
+      "description": "Spread players out in a circular area",
+      "notes": "Useful for minigame spawning"
+    }
+  ],
+  "1.21": [
+    {
+      "command": "ride",
+      "example": "/ride @s mount @e[type=horse,limit=1]",
+      "description": "Make entities ride other entities",
+      "notes": "New in 1.20.5; useful for vehicle mechanics"
+    },
+    {
+      "command": "execute",
+      "example": "/execute if entity @s[tag=admin] run gamemode creative @s",
+      "description": "Conditional gamemode change based on tags",
+      "notes": "Combine with data/tags for permissions"
+    },
+    {
+      "command": "gamemode",
+      "example": "/gamemode spectator @s",
+      "description": "Change player gamemode instantly",
+      "notes": "Modes: survival, creative, adventure, spectator"
+    },
+    {
+      "command": "op",
+      "example": "/op @s",
+      "description": "Grant operator status to a player",
+      "notes": "Requires server configuration"
+    },
+    {
+      "command": "time",
+      "example": "/time set day",
+      "description": "Set world time (day, night, noon, midnight, or tick number)",
+      "notes": "Useful for synchronizing events"
+    }
+  ]
+}
